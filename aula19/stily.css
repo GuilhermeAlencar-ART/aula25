@@ -1,0 +1,69 @@
+:root  {
+    font-size: 62.5%;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.menu {
+    width: 30rem;
+    height: 30rem;
+    background-color: black;
+    border-radius: 2rem;
+    text-align: center;
+    color: white;
+    margin-right: 1rem;
+
+}
+
+.titulo {
+    font-weight: 900;
+     
+}
+
+
+.option {
+    font-size: 2rem;
+    margin: 1.5rem 0;
+    
+
+}
+
+
+.Sair {
+    font-size: 2rem;
+    color: red;
+}
+
+
+.option:hover {
+    color: #FFD700;
+}
+
+.option::before {
+    content: "▶" ;
+     display: inline-block;
+    margin-right: 1rem;
+    opacity: 0;
+}
+.option:hover::before {
+    opacity: 1;
+    color: gold;
+    text-decoration: gold;
+}
+
+
+
+.Sair:hover {
+    font-size: 3.5rem;
+    
+
+
+}
+
+

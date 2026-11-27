@@ -1,0 +1,113 @@
+.tudo {
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    align-content: center;
+}
+ 
+
+.titulo-1 {
+    text-align: center;
+}
+
+.container  {
+    height: 500px;
+    width: 500px;
+    border-radius:20px ;
+    background-color: rgba(5, 5, 5, 0.342);
+     border: 3px  solid rgb(250, 175, 0); 
+     padding: 20px;
+   
+    
+}
+
+.container-input {
+    display: flex;
+  
+  
+    justify-content: space-between;
+    
+
+
+}
+
+.container-input div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.container-input input[type="text"] {
+    flex:1
+
+}
+
+.base {
+    align-self: baseline;
+
+   
+}
+
+.titulo-1 {
+    color: gold;
+}
+
+.primeiro {
+   
+}
+
+.tudo-2 {
+
+}
+
+.estatistica {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; 
+    padding: 20px;
+
+}
+
+.vida  {
+height: 60px;
+width: 170px;
+border: 1px solid blue;
+color: rgb(2, 203, 248);
+border-radius: 10px;
+padding: 5px;
+
+background-color: rgb(17, 104, 123);;
+
+}
+
+.mana {
+    height: 60px;
+width: 200px;
+border: 1px solid blue;
+color: rgb(2, 203, 248);
+border-radius: 10px;
+padding: 5px;
+background-color: rgb(13, 107, 129);;
+
+}
+
+
+.botão {
+    display: flex;
+    height: 60px;
+width: 200px;
+background-color: rgba(45, 225, 25, 0.597);
+border-radius: 10px;
+color: white;
+
+
+align-content: center;
+justify-content: center; align-items: center;
+}
+
+
+.guias {
+    align-self: self-end;
+}

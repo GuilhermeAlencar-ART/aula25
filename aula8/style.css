@@ -1,0 +1,19 @@
+.container {
+    display: flex;
+   justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+    height: 100vh;
+    gap: 10px;
+
+}
+
+.item  {
+    height: 100px;
+    width: 100px;
+
+    background-color: aqua;
+    border: 1px solid black;
+    
+
+}

@@ -1,0 +1,129 @@
+:root {
+    font-size: 62.5%;
+}
+
+
+.tudo {
+   display: inline-block;
+    width: 700px;   
+    height: 500px;
+    border: solid black 1px;
+    background-color: rgba(214, 211, 211, 0.555);
+    padding: 2rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 2rem;
+    
+
+}
+
+.titulo {
+    margin-bottom: 30px
+}
+
+.titulo::before {
+    /* caractere uni code */
+    content: "\1F3C1";
+    margin-right: 10px;
+
+}
+
+
+.numero-1 {
+    color: gold;
+
+}
+    
+.numero-2 {
+    color: silver;
+    background-color: white;
+
+}
+    
+.numero-3 {
+    color: rgb(175, 77, 12);
+    
+}
+    
+
+
+
+
+
+
+.tabela {
+   
+   display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: space-between;
+    font-size: 2rem;
+    padding: 30px;
+    
+    
+}
+
+.linha-1 {
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    
+    
+    gap: 50px;
+    background-color: rgb(5, 5, 5);
+    color: white;
+    
+    
+    
+}
+
+
+.tempo {
+    align-self: self-end;
+}
+
+
+
+
+.linha {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    height: 4rem;
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    
+    
+    
+    gap: 50px;
+    
+    
+ 
+    
+}
+
+.linha:hover {
+    border: solid 2px blue;
+    cursor: pointer;
+}
+
+.linha:nth-child(odd)  {
+    background-color: white;
+} 
+
+
+.linha:nth-child(even) {
+    background-color: rgb(160, 153, 153);
+}
+
+
+.linha:last-child {
+ opacity: 0.3;
+
+}
+
+
+
+
+
+

@@ -1,0 +1,64 @@
+body {
+    background-color: rgb(2, 2, 32);
+    color: white;
+    display: grid;
+    place-items: center;
+    
+}
+
+
+
+.container {
+    display: grid;
+    gap: 16px;
+    width: 500px;
+}
+
+.hud-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 16px;
+}
+
+.hud-row p {
+    font-weight: 700;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+}
+
+.hud-row:nth-child(3) {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+}
+
+.hp {
+    --bar-color: rgb(197, 56, 56) ;
+}
+
+.mana {
+    --bar-color: rgb(56, 105, 197) ;
+}
+
+.vigor {
+    --bar-color:rgb(197, 159, 56);
+}
+
+.bar {
+    height: 16px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 900px;
+    background-color: color-mix(in srgb,var(--bar-color) 20%, transparent ) ;
+    border: 1px solid color-mix(in srgb, var(--bar-color) 50%, rgb(44, 43, 43));
+}
+
+.bar-fill {
+    height: 100%;
+    background-color: var(--bar-color);
+    border-radius: 900px;
+
+}
+
+
+

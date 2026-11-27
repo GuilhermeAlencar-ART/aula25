@@ -1,0 +1,125 @@
+:root {
+
+    font-size: 62,5 ;
+}
+
+
+body {
+    display: flex;
+    flex-direction: row;
+    gap: 20px; 
+    align-items: center;
+    justify-content: center;
+
+}
+
+.card-1 {   
+    
+    width: 200px;
+    height: 300px;
+     background-color: bisque;
+     border-radius: 999px 999px 0.7rem 0.7rem;
+     border: 3px solid rgb(248, 74, 22);
+    
+      align-content: baseline;
+     justify-items: center;
+     padding: 10px;
+    box-sizing: border-box;
+box-shadow: 0 3rem 5rem -2rem #000;
+     
+ 
+}
+
+
+.card-2 {
+ width: 200px;
+    height: 300px;
+     background-color: bisque;
+      border-radius: 999px 999px 0.7rem 0.7rem;
+        border: 2px solid rgb(248, 74, 22);
+
+      align-content: baseline;
+     justify-items: center;
+     padding: 10px;
+     box-sizing: border-box;
+box-shadow: 0 3rem 5rem -2rem #000;
+
+}
+
+
+.card-3 { width: 200px;
+    height: 300px;
+     background-color: bisque;
+      border-radius: 999px 999px 0.7rem 0.7rem;
+
+      border: 2px solid rgb(248, 74, 22);
+      align-content: baseline;
+     justify-items: center;
+     padding: 10px;
+     box-sizing: border-box; 
+     box-shadow: 0 3rem 5rem -2rem #000;
+}
+
+
+.img-1 {
+
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border:  2px solid rgb(248, 74, 22) ;
+     background-image: url("https://images.cults3d.com/0QJBMCJmuKO3qv0FicqS5yiwB4k=/516x516/filters:no_upscale()/https://fbi.cults3d.com/uploaders/31302407/illustration-file/cd7d51f8-7c02-449a-bcc1-053a149fe674/make-heart-void.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+.img-2 {
+     width: 100px;
+    height: 100px;
+    border-radius: 50%;
+     background-image: url("https://i.pinimg.com/736x/de/65/ff/de65ff602afb0cb79ec8105083f287ed.jpg");
+     border:  2px solid rgb(248, 74, 22);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+.img-3 {
+     width: 100px;
+     
+    height: 100px;
+    border-radius: 50%;
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPKicJzCAz1BPeHmvtGYwSrM2k06sUy62pi_oynZsXPw&s=10");
+
+     border:  2px solid rgb(248, 74, 22);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+
+.titulo-1 {
+    color: black;
+    display: flex;
+    align-self: center;
+    justify-self: end;
+
+}
+
+.titulo-2 {
+    color: blue;
+     display: flex;
+    align-self: flex-end;
+    justify-self: center;
+    
+}
+
+.titulo-3 {
+    color: gold;
+     display: flex;
+    align-self: flex-end;
+    justify-self: center;
+}

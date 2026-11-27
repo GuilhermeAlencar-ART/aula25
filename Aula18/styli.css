@@ -1,0 +1,79 @@
+:root {
+    font-size: 62.5%;
+
+}
+
+body {
+    
+       margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #eee
+
+   
+}
+
+.card {
+    width: 25rem;
+    height: 25rem;
+    background-color: white;
+    border: solid 2px rgb(0, 0, 0);
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+    padding-top: 1rem;
+    border-radius: 2rem;
+    position: relative;
+    box-sizing: border-box;
+   
+}
+
+.img-1 {        
+    width: 16rem;
+    height: 10rem;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI-kRUGeiI-Umz0TzYQl9x4zy7yyRpH3ZS5zFN5AoyZA&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: gold solid 1px;
+}
+
+.carac {
+    font-size: 3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: gold;    
+}
+
+.title {
+
+    font-size: 2rem;
+    color: goldenrod;
+    opacity: 0.5
+
+}
+
+.aviso {
+    
+    width: 13rem;
+    height: 3rem;
+    background-color: green;
+    border-radius: 1rem;
+    color: white;
+    position: absolute;
+    top: 0;
+  left: 80%;
+  translate: -50% -45%;;
+  font-size: 1.5rem;
+
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    border: black solid 1px;
+    
+    
+}

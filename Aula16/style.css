@@ -1,0 +1,54 @@
+:root {
+    font-size: 62,5%;
+}
+
+body {
+    
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+}
+
+.placar {
+    background-color: rgb(0, 0, 0); 
+    padding: 4rem;
+    max-width: 60rem;
+    max-height: 60rem;
+    width: 50rem;
+    height: 50rem;
+    text-align: center;
+    border-radius: 2rem;
+    border: solid 3px gold;
+}
+
+.etapa{
+    color: red;
+    font-style: italic;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+}
+
+
+.placar >  h1 {
+    color: white;
+    font-size: 4.8rem;  
+    line-height: 1.1;
+    
+   
+}
+
+.descricao {
+    max-width: 40ch;
+    line-height: 1.6;
+    margin-inline: auto;
+    opacity: 0.5;
+    color: aliceblue;
+    letter-spacing: .3rem;
+    font-weight: bold
+}
+
+.resultado {
+    color: gold;
+    font-size: 6.4rem;
+    letter-spacing: 0.1;
+}

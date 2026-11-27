@@ -1,0 +1,245 @@
+:root {
+    font-size: 62.5%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.container {
+    position: relative;
+   display: grid;
+   grid-template-rows: 1fr 1fr 1fr;
+
+    width:64rem ;
+    height: 40rem;
+    border: solid 2px black;
+   padding: 2rem;
+   overflow: scroll;
+   gap:50px;
+}
+
+.painel {
+
+    position: sticky;
+    top: 0;
+    text-align: center;
+    width: 15rem;
+    height: 15rem;
+    background-color: rgba(0, 255, 255, 0.096);
+    border: rgb(0, 81, 255) 1px solid;
+
+    
+}
+
+.titulo-1 {
+    color: rgb(0, 81, 255);
+    font-size: 2rem;
+    padding: 5rem;
+}
+
+.inf {
+    font-size: 1.5rem;  
+}
+
+
+.missao-1 {
+    position: relative;
+    
+    width: 40rem;
+    height: 10rem;
+    background-color: rgb(219, 231, 231);
+    grid-column: 4;
+    border: solid black 1px;
+    text-align: center;
+    cursor: pointer;
+    
+    
+    
+}
+
+
+.titulo  {
+    color: rgb(29, 3, 77);
+    font-size: 2rem;
+
+}
+
+.dificut-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10rem;
+    height: 3rem;
+   background-color: rgb(241, 19, 12);
+    color: white;
+    font-size: 2rem;
+    border: solid 2px crimson;
+    position: absolute;
+    top: 0;
+    left: 84%;
+    translate: -50% -45%;
+    
+
+}
+
+
+.missao-2 {
+    position: relative;
+     width: 40rem;
+    height: 10rem;
+    background-color: rgb(219, 231, 231);
+    grid-column: 4;
+    border: solid black 1px;
+     text-align: center;
+     cursor: pointer;
+
+}
+
+.titulo-2  {
+    color: rgb(5, 12, 44);
+    font-size: 2rem;
+
+}
+
+
+.dificut-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     width: 10rem;
+    height: 3rem;
+    background-color: rgb(241, 19, 12);
+    color: white;
+    font-size: 2rem;
+     border: solid 2px crimson;
+     position: absolute;
+    top: 0;
+    left: 84%;
+    translate: -50% -45%;
+     
+    
+}
+
+
+
+.missao-3 {
+    position: relative;
+     width: 40rem;
+    height: 10rem;
+    background-color: rgb(219, 231, 231);
+    grid-column: 4;
+    border: solid black 1px;
+     text-align: center;
+     cursor: pointer;
+    
+
+}
+
+
+.titulo-3  {
+    color: rgb(209, 231, 13);
+    font-size: 2rem;
+
+}
+
+
+.dificut-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     width: 10rem;
+    height: 3rem;
+    background-color: rgb(241, 19, 12);
+    color: white;
+    font-size: 2rem;
+     border: solid 2px crimson;
+     position: absolute;
+    top: 0;
+    left: 84%;
+    translate: -50% -45%;
+}
+
+.missao-4 {
+    position: relative;
+     width: 40rem;
+    height: 10rem;
+    background-color: rgb(219, 231, 231);
+    grid-column: 4;
+    border: solid black 1px;
+     text-align: center;
+     cursor: pointer;
+
+}
+
+.titulo-4  {
+    color: rgb(14, 148, 238);
+    font-size: 2rem;
+
+}
+
+
+.dificut-4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     width: 10rem;
+    height: 3rem;
+   background-color: rgb(241, 19, 12);
+    color: white;
+    font-size: 2rem;
+     border: solid 2px crimson;
+     position: absolute;
+    top: 0;
+    left: 84%;
+    translate: -50% -45%;
+}
+
+.missao-5 {
+    position: relative;
+     width: 40rem;
+    height: 10rem;
+    background-color: rgb(219, 231, 231);
+    grid-column: 4;
+    border: solid black 1px;
+     text-align: center;
+     cursor: pointer;
+
+}
+
+
+.titulo-5  {
+    color: rgb(238, 6, 6);
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+
+.dificut-5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     width: 10rem;
+    height: 3rem;
+   background-color: rgb(241, 19, 12);
+    color: white;
+    font-size: 2rem;
+     border: solid 2px crimson;
+     position: absolute;
+    top: 0;
+    left: 84%;
+    translate: -50% -45%;
+    }
+
+
+    .barra {
+        width: 64rem;
+        height: 10rem;
+        background-color: black;
+        grid-row: 1;
+    }

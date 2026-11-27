@@ -1,0 +1,82 @@
+
+body {
+    background-color: gray;
+}
+
+.track-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.track {
+     position: relative;
+    width: 250px;
+    height: 300px;
+    background-color: rgb(58, 56, 56);
+    border-radius: 10px;
+    border: solid 2px rgb(250, 26, 26);
+    padding: 15px;
+    color: white;
+    transition: translate 0.3s ease-in-out;
+
+}
+
+.track p {
+    opacity: 0.5;
+    color: white;
+}
+
+.track-photo {
+
+     width: 100%;
+    height: 140px;
+    background-color: rgb(110, 105, 105);
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.badge {
+    position: absolute;
+    top: 25px;
+    right: 20px;
+    z-index: 1;
+    padding: 3px 8px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 4px;
+
+}
+
+.badge-new {
+    background-color:  yellow;
+    color: black;
+
+}
+
+.badge-locked {
+    color: white;
+    background-color: rgb(44, 43, 43);
+}
+
+.track:has(.badge-locked) {
+    opacity: 0.5;
+    filter: grayscale(1);
+    cursor: not-allowed;
+}
+
+.track:has(.badge-new) {
+    border: 2px solid yellow;
+    box-shadow: 0 0 20px 20px rgb(180, 163, 9);
+}
+
+.track:not(:has(.badge-locked)):hover {
+    translate: 0 -30px;
+}
+
+
+@media (min-width: 900px) {
+    .track-list {
+         grid-template-columns: repeat(4, 1fr);
+    }
+}

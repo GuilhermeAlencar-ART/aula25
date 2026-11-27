@@ -1,0 +1,78 @@
+:root {
+    font-size: 62,5%;
+    
+    --cor-fundo: #eccb85ce;
+    --cor-titulo: #491a12;
+    --cor-preco: #cf1414;
+    --cor-border: #f1cf84;
+    --cor-titulos: #5c1d12;
+}
+
+body {
+    
+    justify-items: center;
+}
+
+.cardapio {
+    background-color:  var(--cor-fundo) ;
+    border: 4px solid var(--cor-border);
+    max-width: 40rem;
+    max-height: 40rem;
+    width: 50rem;
+    height: 35rem;
+    border-radius: 2rem;
+
+
+
+}
+
+.cardapio > h1 {
+    color: var(--cor-titulo);
+    justify-self: center;
+    text-transform: uppercase;
+    letter-spacing: 0.12rem;
+    text-wrap: balance;
+    text-decoration: dotted;
+
+
+}
+
+.item-topo > h2 {
+    text-transform: capitalize;
+    color: var(--cor-titulo);
+    display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  
+}
+
+.precos {
+    display: flex;
+   justify-content: center;
+   align-items: end;
+   align-content: end;
+}
+
+
+.preco-antigo {
+    opacity: 0.5;
+    text-decoration: line-through;
+}
+
+.preco { 
+    font-size: 1.3rem;
+    color: var(--cor-preco);
+
+
+}
+
+.linha {
+     border-top: 1px dotted var(--cor-titulo);
+
+}
+
+.item-descricao {
+    opacity: 0.7;
+    line-height: 1.5;
+    max-width: 48ch;
+}

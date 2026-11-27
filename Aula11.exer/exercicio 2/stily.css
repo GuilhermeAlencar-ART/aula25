@@ -1,0 +1,138 @@
+.tudo {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+   
+   
+}   
+
+.cabecalho {
+    height: 150px;
+    background-color: rgb(240, 232, 230);
+    /* grid-area: cabecalho; */
+    grid-column: 1/3;
+    border: solid black 1px;
+}
+
+.menu {
+    background-color: rgb(248, 246, 244);
+    /* grid-area: menu; */ 
+    grid-column: 1/1;
+     border: solid black 1px;
+}
+
+.conteudo  {
+    background-color: rgb(222, 241, 241);
+    /* grid-area: conteudo; */
+    grid-column: 2/3;
+     border: solid black 1px;
+
+}
+
+.rodape {
+    background-color: rgb(248, 233, 233);
+    /* grid-area: rodape; */
+    grid-column: 1/3;
+ border: solid black 1px; }
+
+
+    .membros {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+
+      
+       
+        border: solid black 1px;
+    }
+.membro-1 {
+    height: 100px;
+    width: 100px;
+    
+    border: solid rgb(238, 12, 12) 2px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5DEmVX0LrWkKcged0cQ_LF9EctUW7WEIB_x6EeE_87Q&s=10");
+    background-size: cover;       /* Ajusta a imagem à tela */
+    background-repeat: no-repeat; /* Evita repetição */
+    background-position: center;  /* Centraliza a imagem */
+    
+}
+.membro-2 {
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    border: solid black 2px;
+     background-image: url("https://preview.redd.it/roland-from-library-of-ruina-v0-78lol7bum9xe1.png?width=640&crop=smart&auto=webp&s=d51c7eb0ba97b6586f9b9a8e9541f7d954c97b6a");
+    background-size: cover;       /* Ajusta a imagem à tela */
+    background-repeat: no-repeat; /* Evita repetição */
+    background-position: center;  /* Centraliza a imagem */
+
+}
+.membro-3 {
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    border: solid black 2px;
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7j18rPqUlaQt-PWLI_5XPQdFEywUR-VBvm7qq8Kk2ZA&s=10");
+    background-size: cover;       /* Ajusta a imagem à tela */
+    background-repeat: no-repeat; /* Evita repetição */
+    background-position: center;  /* Centraliza a imagem */
+
+}
+.membro-4 {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(234, 189, 8);
+    border: solid rgb(245, 168, 12) 2px;
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgiSCzo1DApbJllOd8HVO9o-74GoxgWM3mCGK__oOHlA&s=10");
+    background-size: cover;       /* Ajusta a imagem à tela */
+    background-repeat: no-repeat; /* Evita repetição */
+    background-position: center;  /* Centraliza a imagem */
+
+}
+.membro-5 {
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    border: solid rgb(10, 126, 228) 2px;
+     background-image: url("https://preview.redd.it/stark-v0-k7wul9jih0a41.jpg?width=1080&crop=smart&auto=webp&s=64ddec8bbc3bc5a61c3898cf06b247322b20f120");
+    background-size: cover;       /* Ajusta a imagem à tela */
+    background-repeat: no-repeat; /* Evita repetição */
+    background-position: center;  /* Centraliza a imagem */
+
+}
+.membro-6 {
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    border: solid black 2px;
+     background-image: url("https://preview.redd.it/what-is-god-v0-plizdiz9rbke1.jpg?width=710&format=pjpg&auto=webp&s=93bedc11741cd4616ec34129111f6f85125f2cde");
+    background-size: cover;       /* Ajusta a imagem à tela */
+    background-repeat: no-repeat; /* Evita repetição */
+    background-position: center;  /* Centraliza a imagem */
+
+}
+.membro-7 {
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    border: solid black 2px;
+     background-image: url("https://pbs.twimg.com/media/HIwjIFkaQAAmF6z.jpg");
+    background-size: cover;       /* Ajusta a imagem à tela */
+    background-repeat: no-repeat; /* Evita repetição */
+    background-position: center;  /* Centraliza a imagem */
+
+}
+.membro-8 {
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    border: solid black 2px;
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgfYpBIPEpCR8bnxMI8GKx1Pa6za6NFoGWQFNibjMGjQ&s=10");
+    background-size: cover;       /* Ajusta a imagem à tela */
+    background-repeat: no-repeat; /* Evita repetição */
+    background-position: center;  /* Centraliza a imagem */
+
+}

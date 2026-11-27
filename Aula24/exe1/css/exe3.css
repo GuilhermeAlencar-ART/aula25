@@ -1,0 +1,153 @@
+:root {
+    font-size: 62,5%;
+}
+
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    gap: 10px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 50rem;
+    height: 50rem;
+}
+
+
+.cards {
+    position: relative;
+    width: 10rem;
+    height: 20rem;
+    background-color: rgb(37, 34, 34);
+    border-radius: 10px;
+    border: 4px solid gray;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.cards:first-child .titulo {
+    color: transparent;
+  -webkit-text-stroke: 2px #0e0afd;
+}
+
+.img img {
+    width: 90%;
+    height: 90%;
+    border-radius: 10px;
+    object-position: var(--focus, 50% 20%);
+     object-position: 50% 20%;
+}
+
+.moldura {
+    width: 200px;
+    height: 200px;
+}
+
+.moldura::before {
+    content: "";
+    width: 200px;
+    height: 200px;
+  background: blue ;
+  
+  
+  
+} 
+
+.moldura:hover::before {
+    opacity: 1;
+}
+
+
+
+.rarity {
+    position: absolute;
+    width: 2rem;
+    height: 2rem;
+    translate: 320% -150%;
+    rotate: 45deg;
+
+}
+
+.cards:first-child .rarity {
+    
+    background-color: #c6c6ca;
+    border: 2px solid color-mix(in srgb, #0505f1 40%, transparent );
+}
+
+ .criatura {
+    color: white;
+    opacity: 0.8;
+}
+
+
+.descrição {
+    color: #0505f1;
+    width: 20ch;
+    font-size: 10px;
+}
+
+.estatistica {
+    color: gold;
+}
+
+.cards:nth-child(2) .titulo {
+    color: transparent;
+  -webkit-text-stroke: 2px #fd0a0a;
+}
+
+.cards:nth-child(2) .rarity {
+    translate: 360% -150% ;
+    background-color: #ca09fa;
+    border: 2px solid color-mix(in srgb, #d9f105 40%, transparent );
+}
+
+
+.cards:nth-child(2) .descrição {
+    color: #fd0a0a;
+}
+
+
+.cards:nth-child(3) .titulo {
+    color: transparent;
+  -webkit-text-stroke: 2px #880afd;
+  font-size: small;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image: url("https://i1.sndcdn.com/artworks-XtZd6HqKPXmNERbv-1R9GmQ-t500x500.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+body:has(.cards:nth-child(3):hover)::before {
+    opacity: 1;
+}
+
+.cards:nth-child(3) .criatura {
+     color: transparent;
+  -webkit-text-stroke: 2px #880afd;
+}
+
+.cards:nth-child(3):hover {
+    text-shadow: 8px 8px 12px #880afd;
+}
+

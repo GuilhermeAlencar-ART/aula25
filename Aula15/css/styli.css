@@ -1,0 +1,101 @@
+:root {
+    font-size: 62.5%;
+
+    --color-titulo: #c9a24b;
+    --color-fundo: #383230eb;
+    --color-text: #f0d58a;
+    --color-border: #f8a711;
+    --color-div: #040804;
+
+
+
+}
+
+body {
+  
+    justify-items: center;
+    align-content: center;
+}
+
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    /* título em cima */
+
+    background-color: var(--color-fundo);
+    width: 50rem;
+    height: 20rem;
+
+    border-radius: 2rem;
+    border: 2px solid var(--color-border);
+
+    padding: 20px;
+}
+
+.titulo-1 {
+    color: var(--color-titulo);
+    margin: 0 0 20px 0;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.card-1 {
+    width: 140px;
+    height: 100px;
+
+    background-color: var(--color-div);
+    border: 3px solid var(--color-border);
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskj1MqJPQBGmOs0evFWBfFXpVohdhLIzGX6p1I6w4Pg&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card-2 {
+    width: 140px;
+    height: 100px;
+
+    background-color: var(--color-div);
+    border: 3px solid var(--color-border);
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3d9FdL2_EkM2LxhOspdKxR6-ExhY42i4Suv1yXCqgdg&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card-3 {
+    width: 140px;
+    height: 100px;
+
+    background-color: var(--color-div);
+    border: 3px solid var(--color-border);
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmRrt3WwOYpfByph21catyYDisEDJKSjsiqtaHmJWcLA&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.item {
+    text-align: center;
+}
+
+.item p {
+    color: var(--color-text);
+    margin-top: 10px;
+}

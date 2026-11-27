@@ -1,0 +1,62 @@
+
+
+:root  {
+    font-size: 62.5%;
+}
+
+
+
+.tudo {
+    
+    width: 30rem;
+    height: 30rem;
+    background-color: rgba(55, 8, 143, 0.979);
+    background:  repeating-linear-gradient( 0deg, #17c1eb33 0px,#17c1eb36 .1rem,transparent .1rem, transparent 2.2rem),
+      repeating-linear-gradient(90deg, #17c1eb3a 0px,#17c1eb3b .1rem,transparent .1rem, transparent 2.2rem),
+      linear-gradient(135deg,#480475 0px ,  #8f4dbbc0 , #5b0892 );
+      text-align: center;
+      padding: 2rem;
+      border-radius: 1rem;
+      display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+    
+    
+}
+
+.temp {
+    font-size: 2rem;
+    color: aqua;
+    letter-spacing: 1rem;
+    
+
+}
+
+.titulo {
+    font-size: 4rem;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.data {
+    font-size: 1.5rem;
+    color: white;
+    opacity: 0.5;
+}
+
+
+.botao {
+    border-radius: 1rem;
+    text-align: center;
+    width: 12rem;
+    height: 4rem;
+    background-color: aqua;
+    font-size: 1.3rem;
+    font-weight: 900;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}

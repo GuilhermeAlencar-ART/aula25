@@ -1,0 +1,148 @@
+:root  {
+    font-size: 62.5%;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 1rem;
+    position: relative;
+    width: 120rem;
+    height: 40rem;
+    background-color: rgb(56, 50, 50);
+    border-radius: 1rem;
+    gap: 1rem;
+
+
+
+}
+
+.team h2 {
+    color: white;
+    position: absolute;
+    translate: 1rem;
+    font-size: 3rem;
+
+}
+
+.pilot {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    width: 15rem;
+    height: 10rem;
+    background-color: rgba(22, 18, 18, 0.548);
+    align-self: center;
+    margin-left: 3rem;
+    margin-top: 0.3rem;
+    border-radius: 1rem;
+    border: solid 2px gray;
+    padding: 1rem;
+    gap: 1rem;
+    opacity: 0.5;
+
+}
+
+.pilot:hover {
+    opacity: 1;
+}
+
+.pilot input {
+    
+   background-color: gray;
+    width: 15px;
+  height: 15px;
+  accent-color: #07f126;
+  cursor: pointer;
+  
+  border-radius: 1rem;
+  
+
+}
+
+input[type="checkbox"] {
+ 
+  width: 15px;
+  height: 15px;
+  border: 2px solid  gray;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pilot:has(input:checked) {
+  background-color: color-mix(in srgb, #22c55e 20%, transparent );
+  border-color: green;
+  color: white;
+ 
+    
+}
+
+
+.team:has(.pilot input:checked) .team-hint {
+    opacity: 0;
+}
+
+.start {
+    filter: brightness(1);
+    transition: filter 0.3  s ease-in-out;
+}
+
+.team:has(.pilot input:checked) .start {
+    filter: brightness(3);
+    transition:  2s ease-in-out;
+}
+
+
+
+.pilot strong {
+    
+    color: white;
+}
+
+.pilot span {
+    opacity: 0.9;
+    color: rgb(192, 186, 186);
+    max-width: 40ch;
+}
+
+
+.team-footer {
+    position: absolute;
+    translate: 4rem 30rem;
+    width:110rem;
+    height: 6rem;
+    background-color:rgba(22, 18, 18, 0.548);
+    border-radius: 1rem;
+    border:  2px solid  gray ;
+    padding: 1rem;
+   
+}
+
+.team-footer .team-hint {
+    color: aliceblue;
+    font-size: 1.4rem;
+    opacity: 0.5;
+    
+}
+
+
+.team-footer button {
+    margin-left: 100rem;
+    margin-bottom: 20rem;
+    position: absolute;
+    translate: 0 -3rem;
+    width: 10rem;
+    height: 3rem;
+    background-color: orangered;
+    cursor: pointer;
+    border: #07f126;
+    border-radius: 0.5rem;
+}
+

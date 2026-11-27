@@ -1,0 +1,24 @@
+:root {
+
+--cor-fundo: #000;
+--cor-card: rgb(52, 52, 54);
+--cor-text: #fff;
+}
+
+.tema-claro {
+    --cor-fundo: #ffffff;
+--cor-card: rgb(214, 214, 218);
+--cor-text: #000000;
+}
+
+body {
+    background-color: var(--cor-fundo);
+}
+
+.confg  div {
+    background-color: var(--cor-card);
+    width: 200px;
+    height: 100px;
+    color: var(--cor-text);
+    
+}

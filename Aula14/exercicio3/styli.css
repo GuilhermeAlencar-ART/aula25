@@ -1,0 +1,75 @@
+body {
+    align-items: center;
+    justify-items: center;
+}
+
+.card {
+
+    width: 500px;
+    height: 400px;
+    background-color: rgba(24, 24, 24, 0.905);
+    border: 3px solid rgb(244, 198, 14);
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    justify-items: center;
+    padding: 10px;
+    gap: 20px;
+
+    box-shadow: 13rem 13rem 7rem 3rem #00000053;
+    box-shadow: 10rem 0.8rem 1.6rem #0000009a;
+}
+
+
+.img {
+    width: 150px;
+    height: 150px;  
+    border-radius: 50%;
+    border: 2px solid rgb(244, 198, 14);
+    background-image: url("https://static.wikia.nocookie.net/tsrd/images/0/05/Guerreiro_Do_Fronte.jpg/revision/latest/scale-to-width-down/330?cb=20200219021209&path-prefix=pt-br");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.tudo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.informação {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4rem;
+    margin-top: 3rem;
+    
+}
+
+
+.nome {
+    color: rgba(255, 255, 255, 0.615);
+}
+
+
+
+
+.botão {
+    display: flex;
+    background-color: rgb(177, 11, 44);
+    width: 150px;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 20px;
+    cursor: pointer;
+    outline: 1px solid gold;
+    outline-offset: 3px;
+
+    align-self: end;
+    justify-content: center;
+}

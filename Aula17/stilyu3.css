@@ -1,0 +1,115 @@
+:root {
+    font-size: 62,5%;
+}
+
+body {
+     display: flex;
+    justify-content: center; /* centro horizontal */
+    align-items: center;     /* centro vertical */
+
+    margin: 0;
+    min-height: 100vh;
+}
+
+.tudo {
+    position: relative;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 40rem;
+    height: 17rem;
+    background: linear-gradient(135deg,#520483d7 0px ,  #500377d3 , #3b025ec7),
+    repeating-linear-gradient( 130deg, #a657e6 0px, #b34be4 .6rem, transparent .6rem, transparent 2rem);
+    border-radius: 1rem;
+    aspect-ratio: 1 / 1;
+}
+
+.titulo {
+    font-size: 1.56rem;
+    color: rgb(25, 189, 230);
+    font-weight: 100;
+    letter-spacing: 2px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.final {
+    font-size: 2rem;
+    color: white;
+    font-weight: bolder;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.data {
+    color: white;
+    opacity: 0.5;
+}
+
+
+.botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+    
+    width: 12rem;
+    height: 3rem;
+    background-color: #9333ea;
+    animation: brilho 2s infinite alternate;
+}
+
+
+.img {
+    position: absolute;
+    background: linear-gradient(135deg,  #63bbe4d7 0px ,  #0d4574 , #043b5fef) ;
+    border-radius: 50%;
+    border: solid 2px aqua;
+    width: 15rem;
+    height: 15rem;
+    translate: 165%;
+    object-fit:contain;
+    overflow: hidden;
+    
+}
+
+.sup {
+    position: absolute;
+    translate: 75% 50%;
+    width: 6rem;
+    height: 6rem;
+    background-color: #dee5eb;
+    border-radius: 50%;
+}
+
+.inf {
+    position: absolute;
+    width: 6rem;
+    height: 6rem;
+    background-color: #dee5eb;
+    border-radius: 2rem 2rem 0 0 ;
+    object-fit:cover;
+    translate: 75% 160%;
+    
+    
+
+}
+
+
+
+
+
+
+
+
+@keyframes brilho {
+    from {
+        box-shadow: 0 0 5px #9333ea;
+    }
+
+    to {
+        box-shadow:
+            0 0 15px #a855f7,
+            0 0 35px #7e22ce;
+    }
+}   

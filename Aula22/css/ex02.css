@@ -1,0 +1,93 @@
+body {
+    background-color: rgb(0, 0, 0);
+
+}
+
+.teams {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 20px;
+}
+
+.lobos {
+    --team-color:rgb(60, 118, 165);
+}
+
+.dragoes {
+    --team-color:rgb(165, 60, 60);
+}
+
+.corvos {
+    --team-color:rgb(100, 60, 165);
+}
+
+.serpentes {
+    --team-color:rgb(69, 165, 60);
+}
+
+.team-card {
+    --color-glow:color-mix(in srgb, var(--team-color) 35%, #2a2a2a);
+    max-width:300px ;
+    overflow: hidden;
+    text-align: center;
+    border: 2px solid color-mix(in srgb, var(--team-color)  35%, rgb(61, 60, 60));
+    border-radius: 10px;
+    transition: translate 0.3s ease-in-out,
+    border 0.3s,
+    box-shadow 0.3s;
+
+}
+
+.team-card:hover {
+    translate: 0 -6px;
+    border: 2px solid var(--team-color);
+    box-shadow: 0 0 24px var(--color-glow);
+    
+    
+}
+
+.team-banner {
+    height: 100px;
+    background-color: color-mix(in srgb, var(--team-color) 15%, transparent);
+
+}
+
+.team-body {
+    position: relative;
+    padding: 25px;
+
+
+}
+
+.team-body h3 {
+    color: var(--team-color);
+    font-weight: 700;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.team-body p {
+    font-family:  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    opacity: 0.5;
+}
+
+.team-shield {
+    width: 70px;
+    height: 70px;
+    border: 2px solid var(--team-color);
+    border-radius: 50%;
+    background-color: color-mix(in srgb, var(--team-color) 25%, #222);
+    position: absolute;
+    top: -70px;
+    transform: translateX(-50%);
+    left: 50%;
+}
+
+
+
+@media (min-width: 900px) {
+    .teams {
+         grid-template-columns: repeat(4, 1fr);
+    }
+}
