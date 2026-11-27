@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+}
+
+
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.carta {
+    width: 220px;
+    height: 300px;
+    perspective: 1000px;
+  
+   
+}
+
+.card-iner {
+    display: grid;
+    transform-style: preserve-3d;
+    transition: transform 0.8s ;
+}
+
+
+.carta:is(:hover, :focus-within) .card-iner {
+    transform: rotateY(180deg);
+}
+
+
+.front,
+.back {
+     grid-area: 1 / 1;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;  
+}
+
+.img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHsTCTB9faibHPoP2EOCKP7TdgdeqbzaSqYAsz1crTFw&s=10");
+       background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 2px solid color-mix(in srgb, purple 50%, transparent);
+}
+
+.img-2 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR-b1aQg1_mwF3WPbTd3p-l8UfGWwg1TvQ7HY-RBoICg&s=10);
+       background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 2px solid color-mix(in srgb, rgb(11, 168, 241) 50%, transparent);
+}
+
+.img-3 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQKxm-HqvyK-tUakyseyfzq421OLTSgMXFG4qWvqlgRw&s=10");
+       background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 2px solid color-mix(in srgb, rgb(252, 8, 8) 50%, transparent);
+}
+
+.front {
+    display: grid;
+    place-items: center;
+    background-color: color-mix(in srgb, rgb(224, 136, 224) 10%, transparent);
+    border: 3px solid purple;
+    border-radius: 10px;
+}
+
+.front .nome {
+    color: purple;
+    font-size: 19px;
+}
+.front .nome-2 {
+    color: rgb(5, 184, 255);
+    font-size: 19px;
+}
+.front .nome-3 {
+    color: rgb(253, 12, 12);
+    font-size: 19px;
+}
+
+.back {
+    display: grid;
+    padding: 10px;
+    
+    transform: rotateY(180deg);
+    background-color: color-mix(in srgb, rgb(11, 11, 173) 70%, black);
+    padding: 10px;
+    border: 3px solid color-mix(in srgb, blue 70%, white);
+    border-radius: 10px;
+   
+    
+     
+     
+  
+}
+
+    .back p {
+             color: color-mix(in srgb, blue 30%, white);;
+             align-content : start;
+              border-bottom: 2px solid color-mix(in srgb, blue 30%, white);;
+    }
+
+    
+
+.back h3 {
+    color: color-mix(in srgb, blue 70%, white);;
+      border-bottom: 2px solid color-mix(in srgb, blue 30%, white);;
+      align-self: start;
+}
+
+.back .primeiro {
+        position: absolute;
+        translate: 150px 85px;
+
+       color: rgb(255, 255, 255);
+}
+
+.back .segundo {
+        position: absolute;
+        translate: 150px 140px;
+
+       color: rgb(255, 255, 255);
+}
+
+.back .terceiro {
+        position: absolute;
+        translate: 150px 190px;
+
+       color: rgb(255, 255, 255);
+}
+
+.back .quarto {
+        position: absolute;
+        translate: 150px 245px;
+
+       color: rgb(0, 225, 255);
+}
+
+.back .quarto-2 {
+        position: absolute;
+        translate: 130px 245px;
+
+       color: rgb(132, 0, 255);
+}
+
+.back .quarto-3 {
+        position: absolute;
+        translate: 130px 245px;
+
+       color: rgb(128, 11, 11);
+}

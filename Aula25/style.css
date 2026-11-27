@@ -1,0 +1,58 @@
+  * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #202431;
+    }
+
+    /* CAMADA 1 - PALCO */
+    .palco {
+        perspective: 1000px;
+    }
+
+    /* CAMADA 2 - MOEDA */
+    .moeda {
+        width: 200px;
+        height: 200px;
+        position: relative;
+        transform-style: preserve-3d;
+        transition: transform 0.8s ease-in-out;
+        cursor: pointer;
+    }
+
+    .moeda:hover {
+        transform: rotateY(180deg);
+    }
+
+    /* CAMADA 3 - FACES */
+    .face {
+        position: absolute;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        font-weight: bold;
+        color: white    ;
+        border: 8px solid rgba(255,255,255,0.5);
+        backface-visibility: hidden;
+    }
+
+    .cara {
+        background: linear-gradient(135deg, #e6a817, #a86c00);
+        transform: rotateY(0deg);
+    }
+
+    .coroa {
+        background: linear-gradient(135deg, #3498db, #154360);
+        transform: rotateY(180deg);
+    }
