@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/exe2.css">
+</head>
+
+<body>
+
+    <form class="container">
+
+         <h1>Hamburgueria do Zeca</h1>
+            <p class="primeiro">Monte seu pedido</p>
+
+        <fieldset class="form-section">
+           
+
+            <div class="contador"></div>
+            <legend class="segundo">Seus dados</legend>
+
+            <label for="nome"></label>
+            <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required>
+
+
+
+        </fieldset>
+
+        <fieldset class="form-section">
+
+            <legend>Seu lanche</legend>
+
+            <label for="lanche">lanche:</label>
+            <select id="lanche" name="lanche" required>
+                <option value="" disabled selected>
+                    Escolha um lanche
+                </option>
+                <option value="hamburguer">Hambúrguer</option>
+                <option value="pizza">Pizza</option>
+                <option value="hotdog">Hot dog</option>
+                <option value="sanduiche">Sanduíche</option>
+            </select>
+
+
+            <label for="numero">Quantidade</label>
+            <input type="number" id="numero" placeholder="Quantidade">
+
+
+
+        </fieldset>
+
+
+        <fieldset class="form-section">
+            <legend>Observação</legend>
+
+
+
+            <label for="dica"> Algum recado para a cozinha?</label>
+            <input type="text" id="dica" placeholder="Digite aqui">
+
+            <button class="botão">Enviar pedido</button>
+
+
+
+
+
+
+
+        </fieldset>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </form>
+
+</body>
+
+</html>

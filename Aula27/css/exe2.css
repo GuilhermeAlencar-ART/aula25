@@ -1,0 +1,41 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 500px;
+    height: 600px;
+    text-align: center;
+    gap: 20px;
+    counter-reset: form-section ;
+
+}
+
+.form-section >  legend::before {
+    counter-increment: form-section ;
+    content: counter(form-section, decimal);
+}
+
+
+
+
+.primeiro {
+    opacity: 0.5;
+    margin-top: -25px;
+     counter-reset: etapa;
+}
+
+.segundo {
+    color: black;
+    margin-right: 350px;
+}
+
+.primeiro::before {
+    
+}
